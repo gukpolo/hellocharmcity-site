@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Baltimore GAL Decoder",
+    "type": "PDF guide, 11 pages",
+    "promise": "How Gifted and Advanced Learner identification actually works, what your child can get without it, and word-for-word questions to send your principal.",
+    "url": "https://drive.google.com/file/d/1skGQAQgIA_zTfnn7pflYsRmk-bwuYQ1Y/view?usp=drivesdk",
+    "tone": "yellow",
+    "icon": "star"
+  },
+  {
+    "title": "How to Research Baltimore City Schools",
+    "type": "PDF guide",
+    "promise": "A step-by-step roadmap for figuring out where to start when you're comparing schools or getting ready to enroll.",
+    "url": "https://drive.google.com/file/d/1HHWAyF76Gf5C1cDs_m3rA2ShF7ve63oR/view?usp=drivesdk",
+    "tone": "sage",
+    "icon": "search"
+  },
+  {
+    "title": "2nd Grade ANet Practice Test",
+    "type": "Interactive, timed",
+    "promise": "A practice test that feels like the real thing, so kids get used to sitting and focusing before test day.",
+    "url": "https://claude.ai/public/artifacts/85bfcd39-de7b-45b6-8b15-53a3ea6c58e9",
+    "tone": "blush",
+    "icon": "pencil"
+  },
+  {
+    "title": "Baltimore Block Checker Checklist",
+    "type": "PDF checklist",
+    "promise": "What to look at in the few blocks around a home before you buy or rent, because Baltimore can change block by block.",
+    "url": "https://drive.google.com/file/d/1V5a2qAJPHtwTzoX493pMisMt08Gn8Aat/view?usp=drivesdk",
+    "tone": "yellow",
+    "icon": "home"
+  }
+]

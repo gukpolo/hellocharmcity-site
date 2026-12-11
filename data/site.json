@@ -1,0 +1,18 @@
+{
+  "name": "Hello Charm City",
+  "url": "https://www.hellocharmcity.com",
+  "email": "officialhellocharmcity@gmail.com",
+  "instagram": "https://www.instagram.com/hellocharmcity",
+  "newsletters": {
+    "kids": {
+      "name": "Hello Charm City Kids",
+      "subscribe": "https://hellocharmcitykids.beehiiv.com/subscribe",
+      "home": "https://hellocharmcitykids.beehiiv.com/"
+    },
+    "hcc": {
+      "name": "Hello Charm City",
+      "subscribe": "https://hellocharmcity.beehiiv.com/subscribe",
+      "home": "https://hellocharmcity.beehiiv.com/"
+    }
+  }
+}

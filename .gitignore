@@ -1,0 +1,7 @@
+_site/
+node_modules/
+.DS_Store
+# Keep personal notes out of this public repo
+*Personal_Context*
+*personal-context*
+*.private.md
